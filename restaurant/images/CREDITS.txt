@@ -1,0 +1,60 @@
+صور الموقع / Site photos
+============================================================
+
+كل الصور من ويكيميديا كومنز (Wikimedia Commons) ومرخّصة بترخيص بيسمح بالاستخدام
+المجاني مع ذكر المصدر. تحت كل صورة: المؤلف، الترخيص، وصفحة المصدر.
+All photos are from Wikimedia Commons under the license shown for each one.
+
+1. images/hero.jpg — صورة صالة المطعم / Interior of the restaurant
+   Author : PattayaPatrol
+   License: CC BY-SA 4.0
+   File   : File:DZ6 0547 A cozy stylish restaurant interior with patterned tile floors warm ambient lighting and large glass windows revealing a leafy courtyard - diners enjoy a relaxed meal in an intimate artfully designed space.jpg
+   Source : https://commons.wikimedia.org/wiki/File:DZ6_0547_A_cozy_stylish_restaurant_interior_with_patterned_tile_floors_warm_ambient_lighting_and_large_glass_windows_revealing_a_leafy_courtyard_-_diners_enjoy_a_relaxed_meal_in_an_intimate_artfully_designed_space.jpg
+
+2. images/koshari.jpg — طبق كشري / Koshari plate
+   Author : Basma
+   License: CC BY-SA 4.0
+   File   : File:Egyptian Koshari.jpg
+   Source : https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg
+
+3. images/molokhia.jpg — ملوخية / Molokhia
+   Author : Habib M'henni
+   License: CC BY-SA 3.0
+   File   : File:Molokheya Egypt, 2012.JPG
+   Source : https://commons.wikimedia.org/wiki/File:Molokheya_Egypt,_2012.JPG
+
+4. images/kofta.jpg — الشوي على الفحم / Grilling over charcoal
+   Author : Mona Abo-Abda
+   License: CC BY-SA 4.0
+   File   : File:Grilled Kofta.jpg
+   Source : https://commons.wikimedia.org/wiki/File:Grilled_Kofta.jpg
+
+5. images/kebab.jpg — كباب مشوي / Grilled kebab
+   Author : Lesya Dolyk
+   License: CC BY-SA 2.0
+   File   : File:Lula kebab 2.jpg
+   Source : https://commons.wikimedia.org/wiki/File:Lula_kebab_2.jpg
+
+6. images/omali.jpg — أم علي / Om Ali dessert
+   Author : Fred Cherrygarden
+   License: CC BY-SA 4.0
+   File   : File:Om Ali in Khal el Khalili.jpg
+   Source : https://commons.wikimedia.org/wiki/File:Om_Ali_in_Khal_el_Khalili.jpg
+
+7. images/baba.jpg — بابا غنوج / Baba ghanoush
+   Author : Lablascovegmenu from London
+   License: CC BY 2.0
+   File   : File:Baba ghanoush (hummus de berenjena) (5951645998).jpg
+   Source : https://commons.wikimedia.org/wiki/File:Baba_ghanoush_(hummus_de_berenjena)_(5951645998).jpg
+
+8. images/about.jpg — صالة المطعم / Dining room
+   Author : PattayaPatrol
+   License: CC BY-SA 4.0
+   File   : File:DSC 9844 Cozy cafe interior with warm hanging wicker lamps neatly arranged shelves of treats and inviting wooden seating.jpg
+   Source : https://commons.wikimedia.org/wiki/File:DSC_9844_Cozy_cafe_interior_with_warm_hanging_wicker_lamps_neatly_arranged_shelves_of_treats_and_inviting_wooden_seating.jpg
+
+------------------------------------------------------------
+تراخيص المشاع الإبداعي المستخدمة: CC BY 2.0 / 2.5 / 3.0 / 4.0 و CC BY-SA 2.0 / 3.0 / 4.0.
+نصوص التراخيص الكاملة: https://creativecommons.org/licenses/
+
+لو المطعم بقى حقيقي، استبدلي الصور بصور المطعم نفسه.
