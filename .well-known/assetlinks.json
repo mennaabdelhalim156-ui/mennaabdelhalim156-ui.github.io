@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mennaabdelhalim.amracademy",
+      "sha256_cert_fingerprints": ["7F:6B:09:76:3D:AE:A5:84:E1:FE:C9:DB:55:74:95:04:3C:08:96:38:6A:84:5B:E6:FE:25:F1:40:F9:01:F5:97"]
+    }
+  }
+]
