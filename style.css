@@ -1105,3 +1105,88 @@ footer p {
     }
 
 }
+
+/* =========================================================
+   Featured project card: the Amr English Academy app
+   ========================================================= */
+
+.projects-container .project-card-featured {
+    flex: 1 1 100%;
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 36px;
+    padding: 32px;
+}
+
+.project-featured-body {
+    flex: 1 1 320px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-icon-image img {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: block;
+}
+
+.project-card-featured .project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 0;
+}
+
+.project-actions .project-link {
+    margin-top: 0;
+}
+
+.project-link-quiet {
+    color: #b8b8c8;
+    border-bottom-color: #34304c;
+}
+
+.project-link-quiet:hover {
+    color: white;
+    border-bottom-color: #a78bfa;
+}
+
+.project-shots {
+    flex: 0 0 auto;
+    display: flex;
+    gap: 14px;
+}
+
+.project-shots img {
+    width: 150px;
+    max-width: 100%;
+    aspect-ratio: 1 / 2;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 12px;
+    border: 1px solid #34304c;
+    display: block;
+}
+
+@media (max-width: 900px) {
+
+    .projects-container .project-card-featured {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 26px;
+        padding: 26px;
+    }
+
+    .project-shots {
+        justify-content: center;
+    }
+
+    .project-shots img {
+        flex: 0 1 150px;
+        min-width: 0;
+    }
+}
